@@ -1,5 +1,4 @@
-# phpMVC
-PHP ile yazılmış basit MVC yapısı
+PHP ile yazılmış basit MVC yapısı #phpMVC
 
 Model -> site/veritabani<br>
 View -> site/tasarim<br>
