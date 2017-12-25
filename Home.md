@@ -1,4 +1,4 @@
 ## Yapı
-Model -> site/veritabani
-View -> site/tasarim
-Controller -> site/kontrol
+Model -> site/veritabani<br>
+View -> site/tasarim<br>
+Controller -> site/kontrol<br>
