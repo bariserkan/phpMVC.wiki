@@ -1,4 +1,4 @@
-<h2>Kullanış (dizin/site/)</h2>
+<h2>(dizin/site/)</h2>
 <h3>Veritabani için sorgu oluşturma (Model)</h3>
 Veritabani klasörü altına istenilen isimde sorgu fonksiyonlarının bulunacağı dosya oluşturulur.<br>
 Örnek: <code>../site/veritabani/bilgi.php</code><br>
