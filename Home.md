@@ -1,1 +1,4 @@
-Welcome to the phpMVC wiki!
+## Yapı
+Model -> site/veritabani
+View -> site/tasarim
+Controller -> site/kontrol
